@@ -114,9 +114,9 @@
 
 ### 🆕 最近动态
 <!--START_SECTION:activity-->
-- [LightRAG](https://github.com/ljxpython/LightRAG) — [EMNLP2025] LightRAG: Simple and Fast Retrieval-Augmented Generation
-- [ljxpython](https://github.com/ljxpython/ljxpython) — 
 - [ai-agent-platform](https://github.com/ljxpython/ai-agent-platform) — 企业级 AI Agent 平台底座 · 基于 LangGraph 生态二次开发，开箱即用（FastAPI + Vue 3 + 独立评测中台/打擂与门禁 + 原生知识中台 + AI网关预算 + 全链路可观测 + 沙箱工作区）
+- [ljxpython](https://github.com/ljxpython/ljxpython) — 
+- [LightRAG](https://github.com/ljxpython/LightRAG) — [EMNLP2025] LightRAG: Simple and Fast Retrieval-Augmented Generation
 - [ai-knowledge-deck](https://github.com/ljxpython/ai-knowledge-deck) — 
 - [graphharbor](https://github.com/ljxpython/graphharbor) — Enterprise-grade, open-source LangGraph Agent Server powered by PostgreSQL checkpoints & Redis distributed workers. Subagent traceability & SSE resilience.
 <!--END_SECTION:activity-->
