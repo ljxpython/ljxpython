@@ -88,8 +88,9 @@
 
 ### 🆕 最近动态
 <!--START_SECTION:activity-->
-- [ai-agent-platform](https://github.com/ljxpython/ai-agent-platform) — 发布 `v0.7.0`：新增企业智能办公多 Agent 样板、运行时容灾护栏、评测打擂升级并重构文档
-- [ai-agent-platform-docs](https://github.com/ljxpython/ai-agent-platform-docs) — 上线 Fumadocs 架构官网，支持交互式架构图谱、Mermaid 放大预览与 25 篇架构知识库
-- [ai-knowledge-deck](https://github.com/ljxpython/ai-knowledge-deck) — AI 工程与架构知识卡片整理
-- [mini-hybrid-rag](https://github.com/ljxpython/mini-hybrid-rag) — 纯 Python + pgvector 双路混合检索与流式问答系统
+- [ai-agent-platform](https://github.com/ljxpython/ai-agent-platform) — 企业级 AI Agent 平台底座 · 基于 LangGraph 生态二次开发，开箱即用（FastAPI + Vue 3 + 独立评测中台/打擂与门禁 + 原生知识中台 + AI网关预算 + 全链路可观测 + 沙箱工作区）
+- [ljxpython](https://github.com/ljxpython/ljxpython) — 
+- [ai-agent-platform-docs](https://github.com/ljxpython/ai-agent-platform-docs) — Architecture showcase and documentation portal for ai-agent-platform
+- [LightRAG](https://github.com/ljxpython/LightRAG) — [EMNLP2025] LightRAG: Simple and Fast Retrieval-Augmented Generation
+- [ai-knowledge-deck](https://github.com/ljxpython/ai-knowledge-deck) — 
 <!--END_SECTION:activity-->
