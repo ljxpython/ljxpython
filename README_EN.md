@@ -13,7 +13,6 @@
   <a href="https://ljxpython.github.io/ai-agent-platform-docs/" target="_blank"><img src="https://img.shields.io/badge/Docs%20Portal-ai--agent--platform--docs-4f46e5"/></a>
   <a href="https://github.com/ljxpython/ai-agent-platform" target="_blank"><img src="https://img.shields.io/github/stars/ljxpython/ai-agent-platform?style=social"/></a>
   <a href="https://youtu.be/alkXoXM7b5Y" target="_blank"><img src="https://img.shields.io/badge/YouTube-Demo%201080P-FF0000?logo=youtube&logoColor=white"/></a>
-  <a href="https://www.coder-ljx.cn:8825/" target="_blank"><img src="https://img.shields.io/badge/Blog-coder--ljx.cn-0ea5e9"/></a>
   <a href="https://komarev.com/ghpvc/?username=ljxpython" target="_blank"><img src="https://komarev.com/ghpvc/?username=ljxpython&label=Profile%20Views&color=blue"/></a>
 </p>
 
@@ -47,9 +46,9 @@ This field moves fast, and I'm constantly learning and studying how solid open-s
 | Project | Description |
 |---|---|
 | [**ai-agent-platform**](https://github.com/ljxpython/ai-agent-platform) | Enterprise AI Agent platform foundation: Control Plane (dual-tier RBAC, gateway USD budgets & 429 breakers, 60s Delegation JWT) + Runtime (LangGraph, GraphHarbor incremental checkpoints, context blowup & loop guardrails) + Vue 3 Console + Eval Studio (DeepEval / Position Swap) + Knowledge Studio (LightRAG). |
-| [**ai-agent-platform-docs**](https://github.com/ljxpython/ai-agent-platform-docs) | Architecture & documentation portal ([live site](https://ljxpython.github.io/ai-agent-platform-docs/)): 5 interactive architecture diagrams and 25 engineering articles on production agent systems. |
+| [**ai-agent-platform-docs**](https://github.com/ljxpython/ai-agent-platform-docs) | Architecture & documentation portal ([live site](https://ljxpython.github.io/ai-agent-platform-docs/)): 9 interactive architecture/workflow diagrams and 25 engineering articles on production agent systems. |
 | [**graphharbor**](https://github.com/ljxpython/graphharbor) | Production LangGraph Agent Server with PostgreSQL incremental checkpoints and Redis distributed workers. |
-| [**datapulse-assistant**](https://github.com/ljxpython/datapulse-assistant) | Interactive BI report canvas featuring Text-to-SQL, an AST read-only sandbox, and encrypted credential storage (TypeScript). |
+| [**mini-hybrid-rag**](https://github.com/ljxpython/mini-hybrid-rag) | Pure Python + PostgreSQL (`pgvector` HNSW + `GIN tsvector`) dual-path hybrid RAG & grounded streaming Q&A system. |
 | [**rag-anything-use**](https://github.com/ljxpython/rag-anything-use) | Engineering wrapper and practice for multimodal RAG-Anything. |
 
 #### 📖 Source Studies & Tooling
@@ -89,5 +88,5 @@ This field moves fast, and I'm constantly learning and studying how solid open-s
 - [ai-agent-platform](https://github.com/ljxpython/ai-agent-platform) — Released `v0.7.0` with enterprise office multi-agent reference, runtime guardrails, eval arena upgrades, and refactored docs
 - [ai-agent-platform-docs](https://github.com/ljxpython/ai-agent-platform-docs) — Launched Fumadocs architecture portal with interactive diagrams, zoomable Mermaid views, and 25 engineering articles
 - [ai-knowledge-deck](https://github.com/ljxpython/ai-knowledge-deck) — Structured AI engineering and architecture knowledge cards
-- [datapulse-assistant](https://github.com/ljxpython/datapulse-assistant) — Interactive BI canvas (Text-to-SQL + AST read-only sandbox)
+- [mini-hybrid-rag](https://github.com/ljxpython/mini-hybrid-rag) — Pure Python + pgvector dual-path hybrid RAG and streaming Q&A
 <!--END_SECTION:activity-->
