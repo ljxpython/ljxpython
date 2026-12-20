@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>AI 应用工程师 & 全栈开发者</b><br/>
-  <sub>Agent 工程化 | LangGraph 运行时 | RAG 与评测体系 | 全栈交付 | 测试开发出身</sub>
+  <sub>Agent 工程化 | LangGraph 运行时 | RAG 与评测体系 | 全栈交付</sub>
 </p>
 
 <p align="center">
@@ -21,7 +21,9 @@
 
 ### 👋 关于我
 
-测试开发出身，做过几年自动化框架、性能压测和测试平台全栈，这段经历让我写 AI 应用时优先考虑**确定性、可观测和故障边界**——先把核心链路跑通，再把防护、性能和监控补齐，不做只能看不能用的 Demo。
+我是一名偏理想主义的 Agent 应用开发工程师。早年做全栈和工程质量相关工作的经历，让我对系统稳定性和边界问题比较敏感——写 AI 应用时也总想把核心链路打磨扎实，把防护、性能和可观测一步步补齐，而不是停留在能跑通的 Demo。
+
+这个领域变化很快，我也一直在持续学习、拆解优秀开源项目的设计。手上的几个开源项目都在用心长期维护，很希望能和行业里的前辈与同行多交流思路、一起探讨。
 
 - **当前主力**：[企业级 AI Agent 平台 (`ai-agent-platform`)](https://github.com/ljxpython/ai-agent-platform) 与配套 [架构知识库官网](https://ljxpython.github.io/ai-agent-platform-docs/)
 - **深耕方向**：LangGraph 多智能体编排、上下文与状态持久化、AI 网关预算治理、Agent 评测打擂与全链路追踪

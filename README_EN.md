@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>AI Application Engineer & Full-Stack Developer</b><br/>
-  <sub>Agent Engineering | LangGraph Runtime | RAG & Evaluation | Full-Stack Delivery | QA Background</sub>
+  <sub>Agent Engineering | LangGraph Runtime | RAG & Evaluation | Full-Stack Delivery</sub>
 </p>
 
 <p align="center">
@@ -21,7 +21,9 @@
 
 ### 👋 About Me
 
-With years of experience in QA automation, performance testing, and test platform engineering, I approach AI engineering with **determinism, observability, and failure boundaries** first—shipping working systems before hardening them for real production workloads.
+I'm an idealistic Agent application engineer. Earlier experience in full-stack development and software quality made me care deeply about stability and edge cases. When building AI applications, I try to polish the core workflows properly—adding guardrails, performance tuning, and observability step by step rather than stopping at a quick demo.
+
+This field moves fast, and I'm constantly learning and studying how solid open-source projects are built. I actively maintain my own repositories with care and would love to connect and exchange ideas with peers and experienced engineers in the community.
 
 - **Main Focus**: [Enterprise AI Agent Platform (`ai-agent-platform`)](https://github.com/ljxpython/ai-agent-platform) & its [Architecture Docs Portal](https://ljxpython.github.io/ai-agent-platform-docs/)
 - **Core Interests**: LangGraph multi-agent orchestration, context/state persistence, AI Gateway budget controls, automated agent evaluation, and distributed tracing
