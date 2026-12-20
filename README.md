@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>AI 应用工程师 & 全栈开发者</b><br/>
-  <sub>Agent 工程化 | LLM 应用落地 | Agent & RAG 评测 | 全栈交付 | 测试工程化出身</sub>
+  <sub>Agent 工程化 | LangGraph 运行时 | RAG 与评测体系 | 全栈交付 | 测试开发出身</sub>
 </p>
 
 <p align="center">
@@ -10,8 +10,10 @@
 </p>
 
 <p align="center">
+  <a href="https://ljxpython.github.io/ai-agent-platform-docs/" target="_blank"><img src="https://img.shields.io/badge/架构官网-ai--agent--platform--docs-4f46e5"/></a>
+  <a href="https://github.com/ljxpython/ai-agent-platform" target="_blank"><img src="https://img.shields.io/github/stars/ljxpython/ai-agent-platform?style=social"/></a>
+  <a href="https://www.bilibili.com/video/BV1hFW36LEDv/" target="_blank"><img src="https://img.shields.io/badge/Bilibili-1080P%20实测-00A1D6?logo=bilibili&logoColor=white"/></a>
   <a href="https://www.coder-ljx.cn:8825/" target="_blank"><img src="https://img.shields.io/badge/Blog-coder--ljx.cn-0ea5e9"/></a>
-  <a href="https://github.com/ljxpython" target="_blank"><img src="https://img.shields.io/badge/GitHub-ljxpython-black?logo=github"/></a>
   <a href="https://komarev.com/ghpvc/?username=ljxpython" target="_blank"><img src="https://komarev.com/ghpvc/?username=ljxpython&label=Profile%20Views&color=blue"/></a>
 </p>
 
@@ -19,92 +21,63 @@
 
 ### 👋 关于我
 
-信奉"把复杂系统做简单"的工程哲学。测试出身，懂质量；写 Agent，懂可靠性。专注 Agent 工程化与 LLM 应用落地，拒绝 demo 驱动开发，追求真正可二开、可扩展的工程资产。
+测试开发出身，做过几年自动化框架、性能压测和测试平台全栈，这段经历让我写 AI 应用时优先考虑**确定性、可观测和故障边界**——先把核心链路跑通，再把防护、性能和监控补齐，不做只能看不能用的 Demo。
 
-- 现在在做：企业级 AI Agent 平台（平台控制面 + LangGraph 运行时）、RAG 知识库、Agent & RAG 评测体系
-- 深耕方向：Agent Engineering、LangGraph 生态、MCP 协议与 Skills 体系、全栈 AI 应用工程化
-- 工程底色：测试开发出身，做过自动化框架、性能测试、测试平台，这段经历让我做 AI 工程时把可靠性排在第一位
-- 欢迎交流：Agent 工程化、LLM 应用落地、测试平台建设，欢迎在仓库提 Issue 或 Discussions 发帖
+- **当前主力**：[企业级 AI Agent 平台 (`ai-agent-platform`)](https://github.com/ljxpython/ai-agent-platform) 与配套 [架构知识库官网](https://ljxpython.github.io/ai-agent-platform-docs/)
+- **深耕方向**：LangGraph 多智能体编排、上下文与状态持久化、AI 网关预算治理、Agent 评测打擂与全链路追踪
 
 ---
 
-### 🎯 关注方向
+### 🎯 关注方向与技术栈
 
-| 方向 | 重点 |
+| 领域 | 常用技术与工具 |
 |---|---|
-| 🤖 Agent 工程化与平台建设 | LangGraph 多 Agent 编排、状态持久化、HITL 人机协同、可观测性、企业级平台底座 |
-| 🧠 LLM 应用开发 | RAG 知识库、LightRAG、Text-to-SQL、Agent & RAG 评测（DeepEval / RAGAS / MLflow） |
-| 🌐 全栈 AI 应用 | FastAPI + Vue 3 全栈、MCP 服务开发、TypeScript 全栈、交互式 BI 应用 |
-| 🧪 测试工程化 | 自动化测试框架、性能测试、测试平台工程化（持续维护中） |
-
----
-
-### 🧰 技术栈
-
-**AI / LLM 层**
-`LangGraph` `LangChain` `LightRAG` `MLflow` `MCP` `AutoGen`
-`DeepEval` `RAGAS` `Langfuse` `DeepSeek` `Pi` `Hermes` `OpenAI API`
-
-**全栈开发层**
-`Python` `FastAPI` `Flask` `TypeScript` `Vue 3` `React` `PostgreSQL` `Redis` `Docker`
-
-**测试工程层**
-`PyTest` `Locust` `测试平台开发` `服务端测试` `性能测试`
-
-**工具与基础设施**
-`GitHub Actions` `K8s` `LangSmith` `Grafana` `Prometheus` `Loki`
+| **AI / Agent 工程** | `LangGraph` `LangChain` `MCP` `DeepEval` `LightRAG` `MLflow` `Langfuse` `OpenAI / DeepSeek / Claude` |
+| **全栈与存储** | `Python 3.13` `FastAPI` `TypeScript` `Vue 3` `Next.js / Fumadocs` `PostgreSQL` `Redis` `Docker` |
+| **可观测与交付** | `Grafana` `Prometheus` `Loki` `GitHub Actions` `Kubernetes` `PyTest` `Vitest` `Playwright` |
 
 ---
 
 ### 🌟 代表性项目
 
-#### 🤖 AI 工程实践
+#### 🤖 Agent 工程与平台底座
 
-| 项目 | 描述 |
+| 项目 | 说明 |
 |---|---|
-| [**ai-agent-platform**](https://github.com/ljxpython/ai-agent-platform) | 企业级 AI Agent 平台底座（155 ★），基于 LangGraph 生态二次开发。平台控制面（认证鉴权、双层 RBAC、多租户隔离、审计日志）+ Agent 执行引擎（LangGraph 状态机、MCP/Skills 装配、HITL 人机协同）+ Vue 3 管理控制台 + LightRAG 知识中台 + MLflow 全链路追踪。内置上下文防爆、Token 预算韧性、弹性 MCP 容错，可直接 fork 作为企业私有 Agent 平台的工程底座。 |
-| [**LightRAG**](https://github.com/ljxpython/LightRAG) | LightRAG (EMNLP2025) 本地部署与工程实践，图谱式知识检索 |
-| [**datapulse-assistant**](https://github.com/ljxpython/datapulse-assistant) | 企业级交互式 BI 研报画布，Text-to-SQL + AST 只读沙箱 + 凭据加密密柜（TypeScript） |
-| [**graphharbor**](https://github.com/ljxpython/graphharbor) | 生产级 LangGraph Agent Server，PostgreSQL 状态持久化 + Redis 分布式 Worker |
-| [**rag-anything-use**](https://github.com/ljxpython/rag-anything-use) | RAG-Anything 封装与工程实践 |
-| [**langgraph_teach**](https://github.com/ljxpython/langgraph_teach) | LangGraph 系统性学习笔记与实战 |
+| [**ai-agent-platform**](https://github.com/ljxpython/ai-agent-platform) | 企业级 AI Agent 平台底座：控制面（双层 RBAC / 网关预算与 429 熔断 / 60s Delegation JWT）+ 执行面（LangGraph / GraphHarbor 增量存储 / 上下文防爆与循环刹车）+ Vue 3 工作台 + 评测打擂中心（DeepEval / Position Swap）+ 知识库中心（LightRAG）。 |
+| [**ai-agent-platform-docs**](https://github.com/ljxpython/ai-agent-platform-docs) | `ai-agent-platform` 的在线架构官网与文档站（[点击访问](https://ljxpython.github.io/ai-agent-platform-docs/)）：收录 5 张交互式架构图谱、25 篇企业级 Agent 架构理论与源码实证文章。 |
+| [**graphharbor**](https://github.com/ljxpython/graphharbor) | 面向生产环境的 LangGraph Agent Server，提供 PostgreSQL 增量 Checkpoint 持久化与 Redis 分布式 Worker 调度。 |
+| [**datapulse-assistant**](https://github.com/ljxpython/datapulse-assistant) | 交互式商业智能研报画布（Text-to-SQL + AST 只读沙箱 + 凭据加密密柜，TypeScript）。 |
+| [**rag-anything-use**](https://github.com/ljxpython/rag-anything-use) | RAG-Anything 多模态检索封装与工程实践。 |
 
-#### 📚 学习模板（用 AI 学习 AI）
+#### 📖 源码深潜与工程工具
 
-| 项目 | 描述 |
+| 项目 | 说明 |
 |---|---|
-| [**ai-study-template**](https://github.com/ljxpython/ai-study-template) | 通用技术研学模板，内置 AI 私教，支持源码深潜、框架啃透 |
-| [**knowledge-site-template**](https://github.com/ljxpython/knowledge-site-template) | Markdown-first Astro 知识站模板，聚焦内容输出 |
-| [**knowledge-deck-template**](https://github.com/ljxpython/knowledge-deck-template) | 知识卡片模板，结构化整理技术笔记 |
+| [**deepseek-harness-study**](https://github.com/ljxpython/deepseek-harness-study) | DeepSeek Harness 与 Cordis 微内核架构源码研学笔记。 |
+| [**pi-agent-study**](https://github.com/ljxpython/pi-agent-study) / [**langgraph-deepagents-study**](https://github.com/ljxpython/langgraph-deepagents-study) | 主流 Agent 运行时与 DeepAgents 架构拆解笔记。 |
+| [**gpt-image-gen**](https://github.com/ljxpython/gpt-image-gen) | 基于 OpenAI-compatible Images API 的信息图、架构图与图标生成工具集。 |
+| [**ai-study-template**](https://github.com/ljxpython/ai-study-template) / [**knowledge-site-template**](https://github.com/ljxpython/knowledge-site-template) | 通用源码研学模板与 Markdown-first 静态知识站模板。 |
 
-#### 🧪 测试工程实践
+#### 🧪 测试工程实践（历史沉淀，持续维护）
 
-| 项目 | 描述 |
+| 项目 | 说明 |
 |---|---|
-| [**pytest_framework**](https://github.com/ljxpython/pytest_framework) | 企业级自动化测试框架 |
-| [**locust_framework**](https://github.com/ljxpython/locust_framework) | 基础性能压测框架 |
-| [**test_platform**](https://github.com/ljxpython/test_platform) | 测试开发平台（前端 TypeScript） |
-| [**flask_platform_srv**](https://github.com/ljxpython/flask_platform_srv) | 测试平台后端服务（Flask） |
-
----
-
-### 🧪 测试工程化底色
-
-做 AI 工程之前，我在测试开发领域做了几年：自动化框架、压测体系、测试平台前后端全栈，都自己搭过。这段经历给我留下了两个习惯：对系统稳定性比较执着，以及写代码先想"这东西怎么坏"。不过做工程的顺序还是先把功能跑通，功能稳定之后再加固性能、安全和可观测，不会一上来就先搭监控。测试相关项目持续维护，欢迎参考。
+| [**pytest_framework**](https://github.com/ljxpython/pytest_framework) / [**locust_framework**](https://github.com/ljxpython/locust_framework) | 自动化测试框架与性能压测框架。 |
+| [**test_platform**](https://github.com/ljxpython/test_platform) / [**flask_platform_srv**](https://github.com/ljxpython/flask_platform_srv) | 测试管理平台（TypeScript 前端 + Flask 后端）。 |
 
 ---
 
 ### 🙌 交流与合作
 
-- 以开源分享为主，重视长期积累，欢迎围绕 Agent 工程化、LLM 应用、测试平台一起交流
-- 任一仓库提 Issue，或在 Profile Discussions 发帖都行，想法和问题都欢迎
-- 参与贡献请先看 `good first issue` 和 `help wanted` 标签
+- 欢迎围绕 Agent 工程化、LangGraph 二次开发、评测体系或测试平台提 Issue / Discussions 交流。
 - 个人微信：
-<img src="/assets/image-20250531212549739.png" alt="微信二维码" width="300"/>
+
+<img src="/assets/image-20250531212549739.png" alt="微信二维码" width="260"/>
 
 ---
 
-### 📊 数据卡片
+### 📊 GitHub 数据
 
 <p>
   <img height="165" src="https://streak-stats.demolab.com?user=ljxpython" />
@@ -114,9 +87,8 @@
 
 ### 🆕 最近动态
 <!--START_SECTION:activity-->
-- [LightRAG](https://github.com/ljxpython/LightRAG) — [EMNLP2025] LightRAG: Simple and Fast Retrieval-Augmented Generation
-- [ai-agent-platform](https://github.com/ljxpython/ai-agent-platform) — 企业级 AI Agent 平台底座 · 基于 LangGraph 生态二次开发，开箱即用（FastAPI + Vue 3 + 独立评测中台/打擂与门禁 + 原生知识中台 + AI网关预算 + 全链路可观测 + 沙箱工作区）
-- [ljxpython](https://github.com/ljxpython/ljxpython) — 
-- [ai-knowledge-deck](https://github.com/ljxpython/ai-knowledge-deck) — 
-- [graphharbor](https://github.com/ljxpython/graphharbor) — Enterprise-grade, open-source LangGraph Agent Server powered by PostgreSQL checkpoints & Redis distributed workers. Subagent traceability & SSE resilience.
+- [ai-agent-platform](https://github.com/ljxpython/ai-agent-platform) — 发布 `v0.7.0`：新增企业智能办公多 Agent 样板、运行时容灾护栏、评测打擂升级并重构文档
+- [ai-agent-platform-docs](https://github.com/ljxpython/ai-agent-platform-docs) — 上线 Fumadocs 架构官网，支持交互式架构图谱、Mermaid 放大预览与 25 篇架构知识库
+- [ai-knowledge-deck](https://github.com/ljxpython/ai-knowledge-deck) — AI 工程与架构知识卡片整理
+- [datapulse-assistant](https://github.com/ljxpython/datapulse-assistant) — 交互式 BI 研报画布（Text-to-SQL + AST 只读沙箱）
 <!--END_SECTION:activity-->

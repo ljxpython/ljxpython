@@ -1,8 +1,8 @@
-<h1 align="center">Hi, I'm 李佳欣 (ljxpython) 👋</h1>
+<h1 align="center">Hi, I'm Jiaxin Li (ljxpython) 👋</h1>
 
 <p align="center">
   <b>AI Application Engineer & Full-Stack Developer</b><br/>
-  <sub>Agent Engineering | LLM Applications | Agent & RAG Evaluation | Full-Stack Delivery | QA Engineering Background</sub>
+  <sub>Agent Engineering | LangGraph Runtime | RAG & Evaluation | Full-Stack Delivery | QA Background</sub>
 </p>
 
 <p align="center">
@@ -10,8 +10,10 @@
 </p>
 
 <p align="center">
+  <a href="https://ljxpython.github.io/ai-agent-platform-docs/" target="_blank"><img src="https://img.shields.io/badge/Docs%20Portal-ai--agent--platform--docs-4f46e5"/></a>
+  <a href="https://github.com/ljxpython/ai-agent-platform" target="_blank"><img src="https://img.shields.io/github/stars/ljxpython/ai-agent-platform?style=social"/></a>
+  <a href="https://youtu.be/alkXoXM7b5Y" target="_blank"><img src="https://img.shields.io/badge/YouTube-Demo%201080P-FF0000?logo=youtube&logoColor=white"/></a>
   <a href="https://www.coder-ljx.cn:8825/" target="_blank"><img src="https://img.shields.io/badge/Blog-coder--ljx.cn-0ea5e9"/></a>
-  <a href="https://github.com/ljxpython" target="_blank"><img src="https://img.shields.io/badge/GitHub-ljxpython-black?logo=github"/></a>
   <a href="https://komarev.com/ghpvc/?username=ljxpython" target="_blank"><img src="https://komarev.com/ghpvc/?username=ljxpython&label=Profile%20Views&color=blue"/></a>
 </p>
 
@@ -19,91 +21,60 @@
 
 ### 👋 About Me
 
-I believe in making complex systems simple. My background is in QA engineering, which means I think about reliability before features. These days I spend most of my time on Agent engineering and LLM application delivery — building things that actually work in production, not just in demos.
+With years of experience in QA automation, performance testing, and test platform engineering, I approach AI engineering with **determinism, observability, and failure boundaries** first—shipping working systems before hardening them for real production workloads.
 
-- Currently building: Enterprise AI Agent platform (control plane + LangGraph runtime), RAG knowledge hub, LLM evaluation systems
-- Deep focus: Agent Engineering, LangGraph ecosystem, MCP protocol & Skills system, full-stack AI application engineering
-- Engineering roots: Years of server-side QA, automated testing, and test platform development. That background shows up in how I approach reliability and observability in AI systems.
-- Open to discuss: Agent engineering, LLM application delivery, test platform architecture — feel free to open an Issue or Discussions post
+- **Main Focus**: [Enterprise AI Agent Platform (`ai-agent-platform`)](https://github.com/ljxpython/ai-agent-platform) & its [Architecture Docs Portal](https://ljxpython.github.io/ai-agent-platform-docs/)
+- **Core Interests**: LangGraph multi-agent orchestration, context/state persistence, AI Gateway budget controls, automated agent evaluation, and distributed tracing
 
 ---
 
-### 🎯 Focus Areas
+### 🎯 Focus & Tech Stack
 
-| Area | Focus |
+| Layer | Technologies |
 |---|---|
-| 🤖 Agent Engineering & Platforms | LangGraph multi-agent orchestration, state persistence, HITL, observability, enterprise platform foundations |
-| 🧠 LLM Application Development | RAG knowledge hubs, LightRAG, Text-to-SQL, Agent & RAG evaluation (DeepEval / RAGAS / MLflow) |
-| 🌐 Full-Stack AI Applications | FastAPI + Vue 3 full-stack, MCP service development, TypeScript full-stack, interactive BI apps |
-| 🧪 QA Engineering | Automated testing frameworks, performance testing, test platform development (actively maintained) |
-
----
-
-### 🧰 Tech Stack
-
-**AI / LLM Layer**
-`LangGraph` `LangChain` `LightRAG` `MLflow` `MCP` `AutoGen`
-`DeepEval` `RAGAS` `Langfuse` `DeepSeek` `Pi` `Hermes` `OpenAI API`
-
-**Full-Stack Layer**
-`Python` `FastAPI` `Flask` `TypeScript` `Vue 3` `React` `PostgreSQL` `Redis` `Docker`
-
-**QA Engineering Layer**
-`PyTest` `Locust` `Test Platform Development` `Server-Side Testing` `Performance Testing`
-
-**Tools & Infrastructure**
-`GitHub Actions` `K8s` `LangSmith` `Grafana` `Prometheus` `Loki`
+| **AI / Agent** | `LangGraph` `LangChain` `MCP` `DeepEval` `LightRAG` `MLflow` `Langfuse` `OpenAI / DeepSeek / Claude` |
+| **Full-Stack & Data** | `Python 3.13` `FastAPI` `TypeScript` `Vue 3` `Next.js / Fumadocs` `PostgreSQL` `Redis` `Docker` |
+| **Observability & QA** | `Grafana` `Prometheus` `Loki` `GitHub Actions` `Kubernetes` `PyTest` `Vitest` `Playwright` |
 
 ---
 
 ### 🌟 Featured Projects
 
-#### 🤖 AI Engineering
+#### 🤖 Agent Engineering & Platforms
 
 | Project | Description |
 |---|---|
-| [**ai-agent-platform**](https://github.com/ljxpython/ai-agent-platform) | Enterprise AI Agent platform (155 ★) built on the LangGraph ecosystem. Includes: control plane (auth, dual-layer RBAC, multi-tenant isolation, audit logging) + Agent execution engine (LangGraph state machine, MCP/Skills assembly, HITL) + Vue 3 admin console + LightRAG knowledge hub + MLflow full-chain tracing. Ships with production-grade defenses: context blowup protection, token budget hardening, resilient MCP loading. Fork it as your own enterprise Agent platform foundation. |
-| [**LightRAG**](https://github.com/ljxpython/LightRAG) | LightRAG (EMNLP2025) local deployment and engineering practice — graph-based knowledge retrieval |
-| [**datapulse-assistant**](https://github.com/ljxpython/datapulse-assistant) | Enterprise interactive BI canvas — Text-to-SQL + AST read-only sandbox + encrypted credential vault (TypeScript) |
-| [**graphharbor**](https://github.com/ljxpython/graphharbor) | Production-grade LangGraph Agent Server — PostgreSQL checkpoints + Redis distributed workers |
-| [**rag-anything-use**](https://github.com/ljxpython/rag-anything-use) | RAG-Anything wrapper and engineering practice |
-| [**langgraph_teach**](https://github.com/ljxpython/langgraph_teach) | Systematic LangGraph learning notes and hands-on practice |
+| [**ai-agent-platform**](https://github.com/ljxpython/ai-agent-platform) | Enterprise AI Agent platform foundation: Control Plane (dual-tier RBAC, gateway USD budgets & 429 breakers, 60s Delegation JWT) + Runtime (LangGraph, GraphHarbor incremental checkpoints, context blowup & loop guardrails) + Vue 3 Console + Eval Studio (DeepEval / Position Swap) + Knowledge Studio (LightRAG). |
+| [**ai-agent-platform-docs**](https://github.com/ljxpython/ai-agent-platform-docs) | Architecture & documentation portal ([live site](https://ljxpython.github.io/ai-agent-platform-docs/)): 5 interactive architecture diagrams and 25 engineering articles on production agent systems. |
+| [**graphharbor**](https://github.com/ljxpython/graphharbor) | Production LangGraph Agent Server with PostgreSQL incremental checkpoints and Redis distributed workers. |
+| [**datapulse-assistant**](https://github.com/ljxpython/datapulse-assistant) | Interactive BI report canvas featuring Text-to-SQL, an AST read-only sandbox, and encrypted credential storage (TypeScript). |
+| [**rag-anything-use**](https://github.com/ljxpython/rag-anything-use) | Engineering wrapper and practice for multimodal RAG-Anything. |
 
-#### 📚 Learning Templates (Using AI to Learn AI)
-
-| Project | Description |
-|---|---|
-| [**ai-study-template**](https://github.com/ljxpython/ai-study-template) | General-purpose tech study template with built-in AI tutor — source code deep-dive and framework study |
-| [**knowledge-site-template**](https://github.com/ljxpython/knowledge-site-template) | Markdown-first Astro template for focused knowledge sites |
-| [**knowledge-deck-template**](https://github.com/ljxpython/knowledge-deck-template) | Knowledge card template for structured technical note-taking |
-
-#### 🧪 QA Engineering
+#### 📖 Source Studies & Tooling
 
 | Project | Description |
 |---|---|
-| [**pytest_framework**](https://github.com/ljxpython/pytest_framework) | Enterprise-grade automated testing framework |
-| [**locust_framework**](https://github.com/ljxpython/locust_framework) | Performance & load testing framework |
-| [**test_platform**](https://github.com/ljxpython/test_platform) | Test management platform (TypeScript frontend) |
-| [**flask_platform_srv**](https://github.com/ljxpython/flask_platform_srv) | Test platform backend service (Flask) |
+| [**deepseek-harness-study**](https://github.com/ljxpython/deepseek-harness-study) | Deep-dive study notes on DeepSeek Harness and Cordis microkernel architecture. |
+| [**pi-agent-study**](https://github.com/ljxpython/pi-agent-study) / [**langgraph-deepagents-study**](https://github.com/ljxpython/langgraph-deepagents-study) | Architecture studies of modern agent runtimes and DeepAgents. |
+| [**gpt-image-gen**](https://github.com/ljxpython/gpt-image-gen) | Image, diagram, and icon generation toolkit built on OpenAI-compatible Images APIs. |
+| [**ai-study-template**](https://github.com/ljxpython/ai-study-template) / [**knowledge-site-template**](https://github.com/ljxpython/knowledge-site-template) | Reusable templates for source-code study and Markdown-first knowledge sites. |
 
----
+#### 🧪 QA Engineering (Maintained)
 
-### 🧪 QA Engineering Roots
-
-Before focusing on AI, I spent years in QA engineering — building automation frameworks, load testing systems, and full-stack test platforms from scratch. Two habits stuck: caring about system stability, and thinking about failure modes before writing code. That said, the actual build order is still features first: get the functionality working, then once it's stable, go back and add performance hardening, security, and observability. The testing projects are still maintained; feel free to use them.
+| Project | Description |
+|---|---|
+| [**pytest_framework**](https://github.com/ljxpython/pytest_framework) / [**locust_framework**](https://github.com/ljxpython/locust_framework) | Automated testing and load testing frameworks. |
+| [**test_platform**](https://github.com/ljxpython/test_platform) / [**flask_platform_srv**](https://github.com/ljxpython/flask_platform_srv) | Test management platform (TypeScript frontend + Flask backend). |
 
 ---
 
 ### 🙌 Open to Collaborate
 
-- Primarily focused on open-source sharing and long-term engineering work
-- Happy to exchange ideas on Agent engineering, LLM application delivery, and test platform architecture
-- Open Issues or start a Discussions thread — ideas, questions, suggestions all welcome
-- Want to contribute? Start with `good first issue` and `help wanted` labels
+- Happy to discuss Agent engineering, LangGraph secondary development, evaluation pipelines, or QA infrastructure via GitHub Issues or Discussions.
 
 ---
 
-### 📊 Stats
+### 📊 GitHub Stats
 
 <p>
   <img height="165" src="https://streak-stats.demolab.com?user=ljxpython" />
@@ -113,8 +84,8 @@ Before focusing on AI, I spent years in QA engineering — building automation f
 
 ### 🆕 Recent Activity
 <!--START_SECTION:activity-->
-- [ai-agent-platform](https://github.com/ljxpython/ai-agent-platform) — Enterprise AI Agent platform, built on LangGraph ecosystem (FastAPI + Vue 3 + MCP + Skills + Sandbox + Long-term Memory)
-- [LightRAG](https://github.com/ljxpython/LightRAG) — LightRAG local deployment and engineering practice, graph-based knowledge retrieval
-- [datapulse-assistant](https://github.com/ljxpython/datapulse-assistant) — Enterprise interactive BI canvas: Text-to-SQL + AST sandbox
-- [ai-study-template](https://github.com/ljxpython/ai-study-template) — General-purpose tech study template with AI tutor
+- [ai-agent-platform](https://github.com/ljxpython/ai-agent-platform) — Released `v0.7.0` with enterprise office multi-agent reference, runtime guardrails, eval arena upgrades, and refactored docs
+- [ai-agent-platform-docs](https://github.com/ljxpython/ai-agent-platform-docs) — Launched Fumadocs architecture portal with interactive diagrams, zoomable Mermaid views, and 25 engineering articles
+- [ai-knowledge-deck](https://github.com/ljxpython/ai-knowledge-deck) — Structured AI engineering and architecture knowledge cards
+- [datapulse-assistant](https://github.com/ljxpython/datapulse-assistant) — Interactive BI canvas (Text-to-SQL + AST read-only sandbox)
 <!--END_SECTION:activity-->
